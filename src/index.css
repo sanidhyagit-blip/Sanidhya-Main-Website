@@ -2418,6 +2418,43 @@ select.form-control {
 
 /* Marquee removed — replaced by announcement bar */
 
+/* ===== CONFERENCE MARQUEE BAR ===== */
+@keyframes marqueeScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-bar {
+  width: 100%;
+  background: linear-gradient(90deg, #0A1628 0%, #1B2A4A 50%, #0A1628 100%);
+  border-top: 2px solid var(--accent-gold);
+  border-bottom: 2px solid var(--accent-gold);
+  overflow: hidden;
+  position: relative;
+  z-index: 998;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 35s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.marquee-content {
+  display: inline-block;
+  white-space: nowrap;
+  padding: 10px 0;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-gold-light);
+  letter-spacing: 0.03em;
+}
+
 /* ===== FDP POPUP MODAL ===== */
 @keyframes popupFadeIn {
   from { opacity: 0; transform: scale(0.88); }

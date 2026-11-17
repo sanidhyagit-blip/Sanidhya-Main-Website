@@ -219,7 +219,7 @@ function SubmissionTracker() {
 }
 
 const popupImages = [
-    { src: '/symposium-poster.jpg', alt: 'International Symposium on Resilience, Sustainability & Green Solutions 2026' },
+    { src: '/icai-smr-2026.jpg', alt: 'ICAI-SMR 2026 - International Conference on Artificial Intelligence, Sustainability and Multidisciplinary Research' },
     { src: '/indian-design-patent.jpg', alt: 'Indian Design Patent - Sanidhya' },
 ]
 
@@ -325,6 +325,18 @@ export default function Home() {
                     </div>
                 </div>
             )}
+
+            {/* ===== MARQUEE ===== */}
+            <div className="marquee-bar">
+                <div className="marquee-track">
+                    <span className="marquee-content">
+                        🎓 ICAI-SMR 2026 — International Conference on Artificial Intelligence, Sustainability and Multidisciplinary Research | 📅 30th November – 1st December 2026 | 📍 Goa College of Engineering, Goa | 💻 Online Conference on 02nd December 2026 | 🌐 A Global Platform for AI, Sustainability, Innovation & Multidisciplinary Research | ✨ Special Festive Offer Available!
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        🎓 ICAI-SMR 2026 — International Conference on Artificial Intelligence, Sustainability and Multidisciplinary Research | 📅 30th November – 1st December 2026 | 📍 Goa College of Engineering, Goa | 💻 Online Conference on 02nd December 2026 | 🌐 A Global Platform for AI, Sustainability, Innovation & Multidisciplinary Research | ✨ Special Festive Offer Available!
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    </span>
+                </div>
+            </div>
 
             {/* ===== HERO ===== */}
             <section className="hero" id="hero">
