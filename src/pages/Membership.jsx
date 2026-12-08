@@ -167,8 +167,8 @@ export default function Membership() {
                         <div className="minfo-icon"></div>
                         <h4>Membership Fee</h4>
                         <ul>
-                            <li> ₹3000/- (1 year)</li>
-                            <li> ₹5999/- (2 years)</li>
+                            <li>Annual: ₹4999/-</li>
+                            <li>Two Years: ₹7999/-</li>
                         </ul>
                     </div>
                     <div className="minfo-card">
